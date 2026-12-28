@@ -1,7 +1,8 @@
 {
-  "notes": "安卓测试版，内置更新地址。按系统返回键，选择「更新与更多」检查更新。",
-  "sha256": "34EBC671423F7A0515A78827BA187F121FD155E74E6086F5BAD21AEA1131D213",
-  "versionName": "0.1.8",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Musephone-0.1.8.apk",
-  "versionCode": 27405
+  "notes": "眠花糖机安卓版更名为 Mora OS。新增每日检查更新，聊天时只显示设置红点。精简首次引导和更新设置，优化后台提醒与备份保存。更新前请先完成备份。",
+  "versionCode": 27408,
+  "sizeBytes": 3151861,
+  "versionName": "0.1.10",
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27408.apk",
+  "sha256": "322FDD0D791042183BC943B7AAB4ADF8D37F4BE4850AAD8CB65DEC438D0871B1"
 }
