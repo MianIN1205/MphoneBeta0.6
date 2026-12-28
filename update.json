@@ -1,8 +1,8 @@
 {
-  "notes": "侧滑返回修复版（27409）。返回键现在会先关闭弹窗，再逐级返回。后台陪伴和检查更新可在「设置 → 辅助功能」找到。",
-  "versionCode": 27409,
+  "notes": "录音与相机修复版（27410）。合并重复麦克风请求，关闭面板时释放设备，区分权限拒绝和设备占用。使用真实镜头时会请求相机权限。",
+  "versionCode": 27410,
   "sizeBytes": 3151861,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27409.apk",
-  "sha256": "31FB680F95C9D3074BB5F8E03593053FF28B9387356E73D36CE806C68B820142"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27410.apk",
+  "sha256": "DB55BC65613985F207A4806E61F60C75526B55B83098E62FDC0283AFBF6ED996"
 }
