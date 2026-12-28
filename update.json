@@ -1,8 +1,8 @@
 {
-  "notes": "眠花糖机安卓版更名为 Mora OS。新增每日检查更新，聊天时只显示设置红点。精简首次引导和更新设置，优化后台提醒与备份保存。更新前请先完成备份。",
-  "versionCode": 27408,
+  "notes": "侧滑返回修复版（27409）。返回键现在会先关闭弹窗，再逐级返回。后台陪伴和检查更新可在「设置 → 辅助功能」找到。",
+  "versionCode": 27409,
   "sizeBytes": 3151861,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27408.apk",
-  "sha256": "322FDD0D791042183BC943B7AAB4ADF8D37F4BE4850AAD8CB65DEC438D0871B1"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27409.apk",
+  "sha256": "31FB680F95C9D3074BB5F8E03593053FF28B9387356E73D36CE806C68B820142"
 }
