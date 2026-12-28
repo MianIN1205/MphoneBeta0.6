@@ -1,8 +1,8 @@
 {
-  "notes": "录音与相机修复版（27410）。合并重复麦克风请求，关闭面板时释放设备，区分权限拒绝和设备占用。使用真实镜头时会请求相机权限。",
-  "versionCode": 27410,
-  "sizeBytes": 3151861,
+  "notes": "思考显示与更新提醒修复（27411）。兼容更多接口返回的思考内容，修复主动消息、群聊思考显示和升级后红点残留。",
+  "versionCode": 27411,
+  "sizeBytes": 3155957,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27410.apk",
-  "sha256": "DB55BC65613985F207A4806E61F60C75526B55B83098E62FDC0283AFBF6ED996"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27411.apk",
+  "sha256": "B899EDBF377357D433B662727B3ECF02347A4DC0A0F522677128A5F33C65448E"
 }
