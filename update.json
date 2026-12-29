@@ -1,8 +1,8 @@
 {
-  "notes": "录音提醒（27412）。单条语音约 2 分钟，剩 10 秒倒计时和双震，到时停录后长震、响一声，试听确认后再发送。切到后台时尝试保留本次录音。",
-  "versionCode": 27412,
-  "sizeBytes": 3155957,
+  "notes": "自动文字副本（27414）。修复安装与备份冲突和录音多指误发。文字副本不含附件原件及 API 设置，请在更新前先导出完整备份。",
+  "versionCode": 27414,
+  "sizeBytes": 3164218,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27412.apk",
-  "sha256": "4AA518D35232EE971FC13246BFC17B8722A0536385DCEFF672ACE09D3CD3C2A1"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27414.apk",
+  "sha256": "999E93CACE55BD45CCB47352B65AE81989199BC53F6EDA297B5E7D9924CE5A87"
 }
