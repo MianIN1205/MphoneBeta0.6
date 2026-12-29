@@ -1,8 +1,8 @@
 {
-  "notes": "后台统一为「后台陪伴」，移除循环保活音轨。修复图片提前提示已保存、文件选择冲突。后台收到聊天消息后尽快保存，更新前检查未完成的数据写入。请先导出完整备份。",
-  "versionCode": 27417,
-  "sizeBytes": 3164218,
+  "notes": "后台陪伴与消息提示音使用同款开关。后台统一为「后台陪伴」，移除循环保活音轨。修复图片提前提示已保存、文件选择冲突。后台收到聊天消息后尽快保存，更新前检查未完成的数据写入。请先导出完整备份。",
+  "versionCode": 27418,
+  "sizeBytes": 3160122,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27417.apk",
-  "sha256": "2EF183B4271B1946B9330811E6B71D79B4B8A96B5F2D0FDF8D674F67EBA9A200"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27418.apk",
+  "sha256": "AB193118437A8DA6C90B259A9D3A4D020D0254F964C181D3053610BF8C6F58E2"
 }
