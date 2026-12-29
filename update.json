@@ -1,8 +1,8 @@
 {
-  "notes": "自动文字副本（27414）。修复安装与备份冲突和录音多指误发。文字副本不含附件原件及 API 设置，请在更新前先导出完整备份。",
-  "versionCode": 27414,
+  "notes": "文字副本修复（27415）。保存中遇到记录变化时自动重试，导出时保留选中的版本。文字副本不含附件原件和 API 设置，请先导出完整备份。",
+  "versionCode": 27415,
   "sizeBytes": 3164218,
   "versionName": "0.1.10",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27414.apk",
-  "sha256": "999E93CACE55BD45CCB47352B65AE81989199BC53F6EDA297B5E7D9924CE5A87"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.10-27415.apk",
+  "sha256": "5B68200BE4305669BCF9717222B2942B41F73308F0F437B65E11790B6F16F488"
 }
