@@ -1,8 +1,8 @@
 {
-  "notes": "角色及群设置的「补译」改为一键分批补全，可中途停止，使用文字 API 可能扣费。日语角色会包含纯汉字候选。读网页统一处理分享链接，每轮最多两个公开链接，由 Jina 读取。新增「联网搜索」，开启并接入搜索 MCP 后，支持工具调用的模型可在私聊按需搜索，无需关键词。请覆盖安装，勿卸载。",
-  "versionCode": 27423,
-  "sizeBytes": 3176588,
+  "notes": "恢复更新后的说明弹窗、退订开关和查看更新内容入口。联网搜索调整为提出查找要求时才提供工具。优化后台主动消息到期检查和聊天预览，系统休眠仍可能延迟。请覆盖安装，勿卸载。",
+  "versionCode": 27424,
+  "sizeBytes": 3180684,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27423.apk",
-  "sha256": "365FBEE8673C440FAD04D9E43F248C772D5EF7A4F5D3D4B6E791AEB6E5D965A5"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27424.apk",
+  "sha256": "416A331B7D5FA28067AE60287044A21F00A6FF8C8A24F40DA5555EED6DE27246"
 }
