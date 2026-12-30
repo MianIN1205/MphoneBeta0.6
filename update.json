@@ -1,8 +1,8 @@
 {
-  "notes": "恢复更新后的说明弹窗、退订开关和查看更新内容入口。联网搜索调整为提出查找要求时才提供工具。优化后台主动消息到期检查和聊天预览，系统休眠仍可能延迟。请覆盖安装，勿卸载。",
-  "versionCode": 27424,
+  "notes": "恢复底部版本号开头的 🔹。请直接覆盖安装，无需卸载。",
+  "versionCode": 27425,
   "sizeBytes": 3180684,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27424.apk",
-  "sha256": "416A331B7D5FA28067AE60287044A21F00A6FF8C8A24F40DA5555EED6DE27246"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27425.apk",
+  "sha256": "669B659D14FDBF3E1E36ECF46F604B4BF24E055F7A2EC80E3974648404FFBF9A"
 }
