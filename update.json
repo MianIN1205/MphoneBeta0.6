@@ -1,8 +1,8 @@
 {
-  "notes": "优化状态栏和长按菜单，照片与拍照分开。修复切换聊天时附件显示和引用串到其他窗口的问题。新版更新器支持查看下载进度、取消和中断提示。请先完整备份，直接覆盖安装，无需卸载。",
-  "versionCode": 27429,
-  "sizeBytes": 3184780,
+  "notes": "修复部分安卓输入法点发送只换行，优化长聊天保存、上翻和时间标签。日常文字副本分批处理并自动重试，功能脚本加载异常时提示重载。请先完整备份，直接覆盖安装，无需卸载。",
+  "versionCode": 27435,
+  "sizeBytes": 3188876,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27429.apk",
-  "sha256": "F89B0210BD2D14402D4A107E57B2AD23B75C11BF9D404D58BA26C4FF519A049D"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27435.apk",
+  "sha256": "45642FA90D88EB2BABD09DADC93AF991E39BC59340EE3C1A5199067A4ABAFDE8"
 }
