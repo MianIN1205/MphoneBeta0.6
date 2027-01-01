@@ -1,8 +1,8 @@
 {
-  "notes": "修复部分安卓输入法点发送只换行，优化长聊天保存、上翻和时间标签。日常文字副本分批处理并自动重试，功能脚本加载异常时提示重载。请先完整备份，直接覆盖安装，无需卸载。",
-  "versionCode": 27435,
+  "notes": "聊天通知按会话分开，点击直达对应聊天。减少发送消息和查看状态栏时的重复保存。新版更新器将在首次授权后等待页面恢复再继续安装。升级前请完整备份，直接覆盖安装，无需卸载。",
+  "versionCode": 27436,
   "sizeBytes": 3188876,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27435.apk",
-  "sha256": "45642FA90D88EB2BABD09DADC93AF991E39BC59340EE3C1A5199067A4ABAFDE8"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27436.apk",
+  "sha256": "AD1A98DF71D663BA53802B637FB864169B5F7BA4B77ADE2A29530FBAE1DA4E86"
 }
