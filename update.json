@@ -1,8 +1,8 @@
 {
-  "notes": "对方回复时可继续回车，待发送文字会在回复后依次进入聊天。角色可单独开启窗口内主动发言。优化聊天进入、日常分享和好感度，拆分后台陪伴与消息通知。需要聊天通知请在辅助功能里开启。请先完整备份，再覆盖安装。",
-  "versionCode": 27442,
-  "sizeBytes": 3201164,
+  "notes": "新增通知分类、对话免打扰和两款轻柔短音，优化后台动态提醒、群聊和设置加载。新版支持在后续更新时单次跳过完整备份。请先完整备份，再覆盖安装。",
+  "versionCode": 27445,
+  "sizeBytes": 3422966,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27442.apk",
-  "sha256": "FF5E07F2E3C9394269527F8F1593B0945F7B504B108F720726D47B27017F684F"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27445.apk",
+  "sha256": "989C37AFE57F46EA38A122ED5D04E5B6A77FD823231C955717F48C8E1D655E2C"
 }
