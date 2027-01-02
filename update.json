@@ -1,8 +1,8 @@
 {
-  "notes": "新增通知分类、对话免打扰和两款轻柔短音，优化后台动态提醒、群聊和设置加载。新版支持在后续更新时单次跳过完整备份。请先完整备份，再覆盖安装。",
-  "versionCode": 27445,
-  "sizeBytes": 3422966,
+  "notes": "优化长对话和消息保存性能，减少设置页面卡顿，改善附件内存占用，新增完整去重备份。升级前请保留一份普通完整备份，直接覆盖安装，无需卸载。新版数据库不支持直接降级，去重备份需要27447或以上版本恢复。",
+  "versionCode": 27447,
+  "sizeBytes": 3431234,
   "versionName": "0.1.11",
-  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27445.apk",
-  "sha256": "989C37AFE57F46EA38A122ED5D04E5B6A77FD823231C955717F48C8E1D655E2C"
+  "url": "https://mianin1205.github.io/MphoneBeta0.6/Mora-0.1.11-27447.apk",
+  "sha256": "B867680CEAB06E6DD3FCB6D1D1DBA103EB94C31E6BC5F8F4A6A6E46F98203516"
 }
